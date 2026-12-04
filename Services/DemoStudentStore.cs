@@ -8,16 +8,10 @@ public class DemoStudentStore : IStudentStore
 {
     private readonly object _gate = new();
     private int _nextId = 2;
-    private readonly List<Student> _students = new()
-    {
-        new Student
-        {
-            Id = 1,
-            Name = "Ana Cruz",
-            Email = "ana@example.com",
-            Course = "BSCS"
-        }
-    };
+   private readonly List<Student> _students = new()
+{
+    new Student { Id = 1, Name = "Ana Cruz", Email = "ana@example.com", Course = "BSIT" }
+};
 
     public IReadOnlyList<Student> GetAll()
     {
@@ -45,12 +39,12 @@ public class DemoStudentStore : IStudentStore
         }
     }
 
-    private static Student Copy(Student student)
-        => new Student
-        {
-            Id = student.Id,
-            Name = student.Name,
-            Email = student.Email,
-            Course = student.Course
-        };
+   private static Student Copy(Student student)
+    => new Student
+    {
+        Id = student.Id,
+        Name = student.Name,
+        Email = student.Email,
+        Course = student.Course
+    };
 }

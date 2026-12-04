@@ -35,8 +35,8 @@ public class StudentsController : Controller
         _store.Add(new Student
         {
             Name = input.Name,
-            Email = input.Email
-            // TODO (Slide 30 Activity): Map Course = input.Course
+            Email = input.Email,
+            Course = input.Course
         });
 
         return RedirectToAction(nameof(Index));
