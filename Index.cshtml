@@ -1,0 +1,18 @@
+@model IReadOnlyList<CampusMvc.Models.Student>
+@{
+    ViewData["Title"] = "Students";
+}
+
+<h1>Students</h1>
+<p><a asp-action="Create">Add student</a></p>
+
+<ul>
+@foreach (var student in Model)
+{
+    <li>
+        <a asp-action="Details" asp-route-id="@student.Id">
+            @student.Name
+        </a>
+    </li>
+}
+</ul>

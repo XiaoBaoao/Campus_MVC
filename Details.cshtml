@@ -1,0 +1,10 @@
+@model CampusMvc.Models.Student
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<h1>@Model.Name</h1>
+<p><strong>Email:</strong> @Model.Email</p>
+@* TODO (Slide 30 Activity): Display @Model.Course here *@
+
+<p><a asp-action="Index">Back to students</a></p>

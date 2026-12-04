@@ -1,0 +1,24 @@
+@model CampusMvc.ViewModels.StudentCreateVm
+@{
+    ViewData["Title"] = "Add student";
+}
+
+<h1>Add student</h1>
+
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="All"></div>
+
+    <label asp-for="Name"></label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name"></span>
+
+    <label asp-for="Email"></label>
+    <input asp-for="Email" />
+    <span asp-validation-for="Email"></span>
+
+    @* TODO (Slide 30 Activity): Add Course label, input, and validation span here *@
+
+    <button type="submit">Save</button>
+</form>
+
+<p><a asp-action="Index">Back to students</a></p>
