@@ -4,7 +4,6 @@ using CampusMvc.Models;
 
 namespace CampusMvc.Services;
 
-// Slides 14-17: DemoStudentStore keeps students in memory
 public class DemoStudentStore : IStudentStore
 {
     private readonly object _gate = new();

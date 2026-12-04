@@ -1,6 +1,5 @@
 namespace CampusMvc.Models;
 
-// Slide 12: Define the data shown on screen
 public class Student
 {
     public int Id { get; set; }
