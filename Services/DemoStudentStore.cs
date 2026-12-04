@@ -4,7 +4,6 @@ using CampusMvc.Models;
 
 namespace CampusMvc.Services;
 
-// Slides 14-17: DemoStudentStore keeps students in memory
 public class DemoStudentStore : IStudentStore
 {
     private readonly object _gate = new();
@@ -15,8 +14,8 @@ public class DemoStudentStore : IStudentStore
         {
             Id = 1,
             Name = "Ana Cruz",
-            Email = "ana@example.com"
-            // TODO (Slide 30 Activity): Optional seed value for Course
+            Email = "ana@example.com",
+            Course = "BSCS"
         }
     };
 
@@ -46,13 +45,12 @@ public class DemoStudentStore : IStudentStore
         }
     }
 
-    // Slide 17 Note: "If you add Course later, include it here too."
     private static Student Copy(Student student)
         => new Student
         {
             Id = student.Id,
             Name = student.Name,
-            Email = student.Email
-            // TODO (Slide 30 Activity): Copy Course = student.Course
+            Email = student.Email,
+            Course = student.Course
         };
 }
